@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://www.dentistaparatodosjua.com.br
+Sitemap: https://www.dentistaparatodosjua.com.br/sitemap.xml
